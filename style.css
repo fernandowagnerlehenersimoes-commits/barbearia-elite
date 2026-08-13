@@ -1,0 +1,140 @@
+body {
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+    color: #111;
+    margin-top: 60px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #111;
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: white;
+}
+
+h2 {
+    font-size: 32px;
+    margin-top: 60px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    gap: 30px;
+}
+
+.servico {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 180px;
+    min-height: 100px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.servico:hover {
+    transform: translateY(-5px);
+}
+
+p {
+    font-size: 18px;
+    color: #555;
+}
+
+header strong {
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+
+.servico p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+    margin-top: 25px;
+}
+
+.servico strong {
+    font-size: 20px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #111;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.botao:hover {
+    background-color: #333;
+}
+
+#contacto {
+    margin-top: 80px;
+}
+
+.contacto {
+    background-color: #111;
+    color: white;
+    padding: 50px 30px;;
+    margin-top: 40px;
+    text-align: center;
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.contacto h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.telefone {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servico {
+        width: 250px;
+    }
+}
+
+.descricao {
+    max-width: 600px;
+    margin: 20px auto 0;
+    font-size: 17px;
+    color: #666;
+}
