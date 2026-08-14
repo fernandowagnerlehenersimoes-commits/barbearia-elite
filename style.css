@@ -6,9 +6,12 @@ body {
 h1 {
     font-size: 50px;
     color: #111;
-    margin-top: 60px;
+    margin-top: 70px;
 }
 
+h1 + p {
+    margin-top: -10px;
+} 
 header {
     display: flex;
     justify-content: space-between;
@@ -120,15 +123,19 @@ nav a:hover {
     header {
         flex-direction: column;
         gap: 15px;
+        header {
+    padding: 25px 20px;
+}
     }
 
-    ul {
-        flex-direction: column;
-        align-items: center;
-    }
+   ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
 
     .servico {
-        width: 250px;
+       width: 80%;
     }
 }
 
